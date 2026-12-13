@@ -260,6 +260,10 @@
 	clock-frequency = <I2C_BITRATE_FAST>;
 	status = "okay";
 
+	scl-gpios = <&gpio0 17 0>;
+	sda-gpios = <&gpio0 16 0>;
+	recover-bus-on-init;
+
 	/* Add I2C target devices here, for example:
 	tmp101_cell1: tmp101@48 {
 		compatible = "ti,tmp101";

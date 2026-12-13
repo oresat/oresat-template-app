@@ -177,8 +177,8 @@ The source code in `can.c` and `CO_OD.c` show how to:
   - Two 4.7K pull up resistors to I2C SCL and I2C SDA are already stuffed on board
   - Connect I2C SCL to BME280 board SCK
   - Connect I2C SDA to BME280 board SDI
-  - Connect the BME280 board Vin to Vbus on pin 1 of the CAN connector J3
-  - Connect the BME280 board GND to breakout board GND
+  - Connect the BME280 board Vin to Vbus on any of the VBUSP pads on the left side of the prototyping grid
+  - Connect the BME280 board GND to GND on any of the GND pads surrounding the outside of the prototyping grid
   - DAC output is from `TP28`
   - ADC0 channel 0 inputs from `TP30` which connects on board to the MAX4211 Iout measurement
   - ADC0 channel 1 inputs from `TP44`
