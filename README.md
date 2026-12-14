@@ -227,7 +227,7 @@ need to be specified on the command line.
 #### pyOCD
 
 Alternatively, flashing or debugging can be done with [pyOCD](github.com/pyocd/pyocd). By default pyOCD does not have support for the mcxn947.
-However, it can be added via a [device family pack][https://support.arm.com/documentation/109350/v6/CMSIS/Basic-concepts/CMSIS-Pack] (DFP). Installing DFPs is accomplished using `cpackget`,
+However, it can be added via a [device family pack](https://support.arm.com/documentation/109350/v6/CMSIS/Basic-concepts/CMSIS-Pack) (DFP). Installing DFPs is accomplished using `cpackget`,
 a command line Open-CMSIS-Pack package installer.
 
 ##### Setting up cpackget and Downloading the DFP
